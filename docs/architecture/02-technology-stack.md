@@ -9,7 +9,7 @@ This document provides a comprehensive breakdown of all technologies, frameworks
 | Category         | Technology   | Version  | Purpose                                  |
 | ---------------- | ------------ | -------- | ---------------------------------------- |
 | **Language**     | Java         | 25       | Runtime environment with latest features |
-| **Build Tool**   | Maven        | 3.9.11   | Multi-module project management          |
+| **Build Tool**   | Maven        | 3.10.2   | Multi-module project management          |
 | **Framework**    | Spring Boot  | 4.0.10   | Application framework                    |
 | **AI Framework** | Spring AI    | 2.0.0-M1 | AI integration and tool management       |
 | **Cloud**        | Spring Cloud | 2025.1.5 | Cloud-native patterns                    |
@@ -83,8 +83,8 @@ This document provides a comprehensive breakdown of all technologies, frameworks
 | **git-commit-id-plugin**     | 9.0.1   | Git info in artifacts                |
 | **spotless-maven-plugin**    | 3.12.0  | Code formatting (Google Java Format) |
 | **cyclonedx-maven-plugin**   | 2.9.2   | SBOM generation                      |
-| **maven-dependency-plugin**  | 3.9.0   | Source unpacking                     |
-| **exec-maven-plugin**        | 3.5.0   | Java execution during build          |
+| **maven-dependency-plugin**  | 3.11.0  | Source unpacking                     |
+| **exec-maven-plugin**        | 3.7.0   | Java execution during build          |
 | **frontend-maven-plugin**    | 2.0.0   | React build integration              |
 
 ### Frontend Stack
@@ -433,7 +433,7 @@ mvn spring-boot:run -Dspring-boot.run.profiles=openai,dev
 | Component  | Min Version | Recommended | Max Tested |
 | ---------- | ----------- | ----------- | ---------- |
 | Java       | 21          | 25          | 25         |
-| Maven      | 3.9.0       | 3.9.11      | 3.9.11     |
+| Maven      | 3.9.0       | 3.10.2      | 3.10.2     |
 | PostgreSQL | 14          | 16          | 16         |
 | Node.js    | 20          | 23.4.0      | 23.4.0     |
 | Docker     | 24.0        | 27.x        | 27.x       |

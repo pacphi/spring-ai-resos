@@ -297,7 +297,7 @@ curl http://localhost:8081/api/auth/status  # MCP Client
 
 ### Build & Code Generation
 
-- **Maven**: 3.9.11
+- **Maven**: 3.10.2
 - **OpenAPI Generator**: Client code generation
 - **JavaParser**: Entity transformation
 - **Spotless**: Code formatting
