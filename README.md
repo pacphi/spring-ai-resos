@@ -37,7 +37,7 @@ Use-case:
 - Spring Cloud 2025.1.5
 - Spring Security 7.0.9
 - Java 25
-- Maven 3.9.11
+- Maven 3.10.2
 
 ## Getting started
 
